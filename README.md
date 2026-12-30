@@ -1,34 +1,17 @@
-# Loja de EPIs — Engenharia Civil 🏗️
+# Loja de EPIs para construção civil
 
-Site de uma loja fictícia de Equipamentos de Proteção Individual (EPIs) voltada para profissionais da construção civil.
-
-Projeto criado durante a **Imersão Front-End com IA da Alura**.
-
-## Funcionalidades
-
-- Página de produtos com detalhes de capacetes, botas, óculos e luvas
-- Seção institucional (Sobre Nós)
-- Formulário de contato para solicitação de orçamento
-- Navegação por âncoras entre seções
-- Layout responsivo
-
-## Tecnologias
-
-- HTML5 (semântico)
-- CSS3
+Criei uma página para uma loja fictícia de equipamentos de proteção individual durante a **MasterClass de Imersão Front-End com IA da Alura**. O visitante pode consultar quatro tipos de produto e ir direto ao formulário de orçamento pelo menu.
 
 ## Como visualizar
 
-Basta abrir o arquivo `index.html` no navegador ou acessar via GitHub Pages (se habilitado).
+Salve [index.html](./index.html) e [style.css](./style.css) na mesma pasta e abra `index.html` no navegador.
 
-## Estrutura
+Use o menu para alternar entre **Produtos**, **Sobre** e **Contato**. Em **Contato**, tente enviar o formulário vazio para ver como o navegador sinaliza os campos obrigatórios.
 
-```
-├── index.html    # Página principal
-├── style.css     # Estilos do site
-└── README.md
-```
+> O formulário é uma demonstração. Não há serviço de envio de orçamentos. Use dados fictícios nos testes.
 
-## Contexto
+## O que pratiquei
 
-Projeto desenvolvido como parte da MasterClass de Imersão Front-End com IA da Alura, com foco em estruturação semântica de HTML e estilização com CSS.
+- **HTML semântico** — Usei um elemento `article` para cada categoria do catálogo de capacetes, botas, óculos e luvas. As âncoras do menu apontam para as seções da página.
+- **Formulários** — Associei rótulos aos campos e usei `required` e `type="email"` para validar o preenchimento no navegador.
+- **CSS responsivo** — Usei `clamp()` para ajustar o tamanho do título. A partir de 768 px de largura, uma regra de CSS centraliza o menu e aumenta o espaçamento interno do formulário.
